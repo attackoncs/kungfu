@@ -32,6 +32,7 @@ build/
 build-*/
 cmake-build-debug/
 dist/
+target/
 
 # Debug related
 debug-example/
@@ -41,3 +42,4 @@ debug-example/
 *.csv
 *.xls
 *.xlsx
+.gitignore
